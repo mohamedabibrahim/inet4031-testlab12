@@ -17,30 +17,27 @@ The application code and scaffolding are provided. Your job is to complete the D
 ---
 
 # Project Overview
+This lab sets up a Docker-based ticket system using Apache, Flask, and MariaDB.
 
-<!-- Briefly describe what this application does in your own words.
-     What problem does it solve? What does a user interact with? -->
 
-# Prerequisites
+# Prerequisites & Tech Used
 
-<!-- List what needs to be installed or configured on the VM before this lab
-     will work. Include Docker, Docker Compose, and anything else required. -->
+- Docker
+- Docker Compose
+- Flask (Python)
+- Apache
+- MariaDB
 
-# Getting Started
+# How to Run
 
-<!-- Explain how a new teammate would bring this stack up from a fresh clone.
-     Walk through every command they need to run, in order. -->
+1. docker compose up -d
+2. Open http://localhost:80
+3. Use the web interface or curl commands
 
-# Configuration
+# Testing
+- Verified API health endpoint
+- Created tickets via curl and web
+- Confirmed data persistence after restart
 
-<!-- Explain the .env file: what it is, what variables it contains,
-     and what a teammate needs to provide that is not in this repository. -->
-
-# Verification
-
-<!-- Describe how to confirm the stack is running correctly.
-     Reference the check script and what a passing run looks like. -->
-
-# Feedback (Optional)
-
-<!-- Do you have any feedback you would like to give us after completing this lab? What are some things you enjoyed? What about others that you felt was lackluster? Or maybe there was something that we missed that you'd love for us to touch on! This will help us improve the INET 4031 lab experience. We appreciate everything we can get!  -->
+# Screenshots
+Screenshots are included in the repository.
