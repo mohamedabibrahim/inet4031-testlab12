@@ -40,4 +40,4 @@ This lab sets up a Docker-based ticket system using Apache, Flask, and MariaDB.
 - Confirmed data persistence after restart
 
 # Screenshots
-Screenshots are included in the repository.
+Screenshots are in the group doc.
